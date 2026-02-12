@@ -264,7 +264,7 @@ superstore-returns-analysis/
 
 Richard Rivera Cartagena
 [LinkedIn](https://www.linkedin.com/in/richard-rivera-cartagena/) · [GitHub](https://github.com/RichRC)
-- Tableau Public: [View Profile](https://public.tableau.com/app/profile/richard.rivera.cartagena)
+
   
 
 ---
