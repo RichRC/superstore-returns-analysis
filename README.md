@@ -262,11 +262,10 @@ superstore-returns-analysis/
 
 ## 👤 Author
 
-**Richard Rivera Cartagena**
-
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/yourprofile)
+Richard Rivera Cartagena
+[LinkedIn](https://www.linkedin.com/in/richard-rivera-cartagena/) · [GitHub](https://github.com/RichRC)
 - Tableau Public: [View Profile](https://public.tableau.com/app/profile/richard.rivera.cartagena)
-- Email: your.email@example.com
+  
 
 ---
 
